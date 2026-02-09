@@ -1,0 +1,33 @@
+---
+title: "spiritual trajectory quadrants"
+image: "[[spiritual-trajectory-quadrants.svg]]"
+category: equations
+media_type: vector
+format: "svg"
+size_bytes: 5369
+source: "03_MASTER_EQUATION/_Media/spiritual-trajectory-quadrants.svg"
+date_added: 2026-02-09
+status: draft
+tags:
+  - media
+  - equations
+
+alt_text: "Mathematical equation diagram: spiritual trajectory quadrants — Theophysics framework by David Lowe"
+description: "spiritual trajectory quadrants — from the Theophysics master equation framework unifying physics, consciousness, and theology through the Logos Field. By David Lowe."
+keywords:
+  - theophysics
+  - mathematical framework
+  - logos field
+  - master equation
+  - physics theology
+author: "David Lowe"
+site: "theophysics.org"
+license: "All rights reserved"
+---
+
+# spiritual trajectory quadrants
+
+![[spiritual-trajectory-quadrants.svg]]
+
+**Source:** `03_MASTER_EQUATION/_Media/spiritual-trajectory-quadrants.svg`
+**Format:** svg | **Size:** 5,369 bytes
